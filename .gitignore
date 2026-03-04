@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv*/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Data files (不提交原始数据)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+data/exports/*.csv
+data/exports/*.xlsx
+*.xlsx
+*.xls
+
+# Configuration (不提交敏感配置)
+config/database.ini
+config/.env
+.env
+*.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Reports
+reports/*.pdf
+reports/*.docx
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.svg
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/exports/.gitkeep
+!reports/figures/.gitkeep
+
